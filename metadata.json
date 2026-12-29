@@ -1,0 +1,6 @@
+{
+  "name": "Personal Finance Tracker — Level 27 JPA",
+  "description": "Production-ready Java 21, Spring Boot 3.4.x, Spring Data JPA, Hibernate, and H2 (PostgreSQL mode) Personal Finance Tracker project with batched 75,000-row seeding, indexed entities, parameterized JPQL aggregations, input hygiene, JUnit 5 timing tests, CI workflow, and interactive project workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

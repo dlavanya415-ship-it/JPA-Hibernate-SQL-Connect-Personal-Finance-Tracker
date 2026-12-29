@@ -1,0 +1,38 @@
+# Java / Maven / Spring Boot
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+hs_err_pid*
+replay_pid*
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# H2 embedded database files
+*.mv.db
+*.trace.db
+*.lock.db
+
+# IDE metadata
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# Node / Vite workbench
+node_modules/
+build/
+dist/
+coverage/
+
+# OS & environment secrets
+.DS_Store
+Thumbs.db
+.env*
+!.env.example
